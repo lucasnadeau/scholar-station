@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+langchain-core
+langchain-openai
+langchain-ollama
+langchain-classic
+python-dotenv
+newsapi-python
+tavily-python
+python-dateutil
+requests
